@@ -1,0 +1,12 @@
+{
+  "image": "docker.io/library/python:3.11-alpine",
+  "k": 4,
+  "startup_s": [
+    1.1961691139949835,
+    1.3451803029965959,
+    1.3405117810034426,
+    1.1277304739996907
+  ],
+  "service_mean": 0.18,
+  "service_sigma": 0.35
+}
